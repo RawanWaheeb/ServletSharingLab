@@ -1,0 +1,47 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+
+         version="6.0">
+
+
+
+
+
+
+
+    <context-param>
+        <param-name>Country</param-name>
+        <param-value>Egypt</param-value>
+    </context-param>
+    
+    
+    <servlet>
+        <servlet-name>setServlet</servlet-name>
+        <servlet-class>com.iti.servlets.SetDataServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>setServlet</servlet-name>
+        <url-pattern>/set</url-pattern>
+    </servlet-mapping>
+
+
+    <servlet>
+        <servlet-name>getServlet</servlet-name>
+        <servlet-class>com.iti.servlets.GetDataServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>getServlet</servlet-name>
+        <url-pattern>/get</url-pattern>
+    </servlet-mapping>
+    
+
+
+
+</web-app>
